@@ -1,5 +1,4 @@
 import { Text, View } from "react-native";
-import ThreeScene from "./components/threeScene";
 
 export default function Index() {
   return (
@@ -10,7 +9,6 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <ThreeScene />
       <Text>Edit app/index.tsx to edit this screen.</Text>
     </View>
   );
